@@ -1,0 +1,270 @@
+$color-gold: #d4b483;
+$color-beige: #ede0d0;
+$color-black: #000000;
+$color-white: #fff;
+$color-gray-light: #ccc;
+$color-gray-hover: #333;
+
+$font-main: sans-serif;
+$transition-fast: 0.2s ease;
+$transition-standard: 0.3s ease;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin img-cover($height: 250px) {
+  width: 100%;
+  height: $height;
+  object-fit: cover;
+}
+
+body {
+  font-family: $font-main;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url("../images/kuhinja2.png");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  min-height: 400px;
+  width: 100%;
+  @include flex-center;
+}
+
+.custom-title, .custom-button {
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.custom-title {
+  background-color: $color-gold;
+  padding: 20px;
+}
+
+.custom-button {
+  background-color: $color-black;
+  color: $color-white;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.custom-navbar {
+  background-color: $color-gold !important;
+  padding: 10px 0;
+
+  .navbar-collapse {
+    @media (max-width: 991px) {
+      text-align: center;
+      padding-bottom: 20px;
+    }
+  }
+
+  .navbar-nav {
+    @media (max-width: 991px) {
+      padding-left: 0 !important; 
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+
+  .nav-item {
+    @media (max-width: 991px) {
+      width: 100%;
+      max-width: 250px; 
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2); 
+      margin: 0 auto; 
+    }
+    
+    &:last-child {
+      border-bottom: none; 
+    }
+  }
+
+  .nav-link {
+    color: $color-black !important;
+    font-weight: 500;
+    text-transform: uppercase;
+    padding: 12px 20px !important;
+    letter-spacing: 1px;
+    display: block;
+  }
+
+  .nav-separator {
+    @media (max-width: 991px) {
+      display: none !important;
+    }
+  }
+}
+
+.feature-box {
+  border-right: 1px solid $color-gray-light;
+  padding: 20px;
+
+  .feature-icon {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .feature-text {
+    font-size: 1.1rem;
+    text-transform: none;
+  }
+}
+
+.service-card {
+  background-color: $color-beige;
+  border-radius: 25px;
+  border: none;
+
+  .bg-white {
+    background-color: $color-white !important;
+    border-radius: 20px !important;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+}
+
+.service-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: $color-black;
+}
+
+.gallery-category {
+  background-color: $color-beige;
+  padding: 10px 0;
+  border-radius: 10px;
+  letter-spacing: 2px;
+}
+
+.gallery-img, .order-gallery-img {
+  @include img-cover(250px);
+  transition: transform $transition-standard;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.03);
+  }
+}
+
+.order-gallery-img {
+  height: 180px;
+  border-radius: 8px;
+  
+  &:hover { transform: scale(1.05); }
+}
+
+.more-photos-box {
+  background-color: $color-beige;
+  height: 180px;
+  width: 100%;
+  border: 2px dashed $color-gold;
+  transition: background-color $transition-standard;
+  @include flex-center;
+
+  &:hover { background-color: $color-gold; }
+  a { letter-spacing: 1px; font-size: 0.9rem; text-decoration: none; color: $color-black; }
+}
+
+.custom-input-group {
+  background-color: $color-beige;
+  border-radius: 50px;
+  padding: 5px 20px;
+
+  .custom-input, textarea.form-control:focus {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: $color-black;
+  }
+
+  .form-label {
+    min-width: 80px;
+    font-weight: 500;
+  }
+}
+
+.btn-black {
+  background-color: $color-black;
+  color: $color-white;
+  letter-spacing: 2px;
+  transition: $transition-standard;
+  border: none;
+
+  &:hover {
+    background-color: $color-gray-hover;
+    color: $color-white;
+  }
+}
+
+.custom-footer {
+    background-color: $color-gold !important; // Vrne tvojo barvo ozadja
+    color: $color-black;
+    padding: 40px 0;
+
+    
+    .footer-icon {
+        width: 25px !important;
+        height: auto;
+        margin-right: 15px;
+    }
+
+    .social-icons {
+        margin: 20px 0;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+
+        img {
+            width: 60px !important;
+            height: auto;
+        }
+    }
+
+    @media (max-width: 767px) {
+        text-align: center;
+        
+        .d-flex {
+            justify-content: center !important;
+            margin-bottom: 1rem;
+        }
+    }
+}
+
+.footer-nav {
+    padding: 0;
+    margin: 20px 0 0 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    li {
+        width: 100%;
+        max-width: 200px;
+        border-bottom: 1px solid $color-black;
+        margin-bottom: 12px;
+        padding-bottom: 5px;
+        text-align: center;
+
+        a {
+            text-decoration: none;
+            color: $color-black !important; // Prisili črno barvo teksta
+            font-family: $font-main;
+            font-weight: 500;
+            display: block;
+        }
+    }
+}
