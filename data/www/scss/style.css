@@ -1,0 +1,242 @@
+body {
+  font-family: sans-serif;
+}
+
+.hero-section {
+  background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), url("../images/kuhinja2.png");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  min-height: 400px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-title, .custom-button {
+  width: 90%;
+  max-width: 800px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.custom-title {
+  background-color: #d4b483;
+  padding: 20px;
+}
+
+.custom-button {
+  background-color: #000000;
+  color: #fff;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.custom-navbar {
+  background-color: #d4b483 !important;
+  padding: 10px 0;
+}
+@media (max-width: 991px) {
+  .custom-navbar .navbar-collapse {
+    text-align: center;
+    padding-bottom: 20px;
+  }
+}
+@media (max-width: 991px) {
+  .custom-navbar .navbar-nav {
+    padding-left: 0 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 991px) {
+  .custom-navbar .nav-item {
+    width: 100%;
+    max-width: 250px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+  }
+}
+.custom-navbar .nav-item:last-child {
+  border-bottom: none;
+}
+.custom-navbar .nav-link {
+  color: #000000 !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  padding: 12px 20px !important;
+  letter-spacing: 1px;
+  display: block;
+}
+@media (max-width: 991px) {
+  .custom-navbar .nav-separator {
+    display: none !important;
+  }
+}
+
+.feature-box {
+  border-right: 1px solid #ccc;
+  padding: 20px;
+}
+.feature-box .feature-icon {
+  height: 60px;
+  width: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.feature-box .feature-text {
+  font-size: 1.1rem;
+  text-transform: none;
+}
+
+.service-card {
+  background-color: #ede0d0;
+  border-radius: 25px;
+  border: none;
+}
+.service-card .bg-white {
+  background-color: #fff !important;
+  border-radius: 20px !important;
+}
+.service-card h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.service-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.gallery-category {
+  background-color: #ede0d0;
+  padding: 10px 0;
+  border-radius: 10px;
+  letter-spacing: 2px;
+}
+
+.gallery-img, .order-gallery-img {
+  width: 100%;
+  height: 250px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.gallery-img:hover, .order-gallery-img:hover {
+  transform: scale(1.03);
+}
+
+.order-gallery-img {
+  height: 180px;
+  border-radius: 8px;
+}
+.order-gallery-img:hover {
+  transform: scale(1.05);
+}
+
+.more-photos-box {
+  background-color: #ede0d0;
+  height: 180px;
+  width: 100%;
+  border: 2px dashed #d4b483;
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.more-photos-box:hover {
+  background-color: #d4b483;
+}
+.more-photos-box a {
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #000000;
+}
+
+.custom-input-group {
+  background-color: #ede0d0;
+  border-radius: 50px;
+  padding: 5px 20px;
+}
+.custom-input-group .custom-input, .custom-input-group textarea.form-control:focus {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #000000;
+}
+.custom-input-group .form-label {
+  min-width: 80px;
+  font-weight: 500;
+}
+
+.btn-black {
+  background-color: #000000;
+  color: #fff;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+  border: none;
+}
+.btn-black:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.custom-footer {
+  background-color: #d4b483 !important;
+  color: #000000;
+  padding: 40px 0;
+}
+.custom-footer .footer-icon {
+  width: 25px !important;
+  height: auto;
+  margin-right: 15px;
+}
+.custom-footer .social-icons {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.custom-footer .social-icons img {
+  width: 60px !important;
+  height: auto;
+}
+@media (max-width: 767px) {
+  .custom-footer {
+    text-align: center;
+  }
+  .custom-footer .d-flex {
+    justify-content: center !important;
+    margin-bottom: 1rem;
+  }
+}
+
+.footer-nav {
+  padding: 0;
+  margin: 20px 0 0 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer-nav li {
+  width: 100%;
+  max-width: 200px;
+  border-bottom: 1px solid #000000;
+  margin-bottom: 12px;
+  padding-bottom: 5px;
+  text-align: center;
+}
+.footer-nav li a {
+  text-decoration: none;
+  color: #000000 !important;
+  font-family: sans-serif;
+  font-weight: 500;
+  display: block;
+}/*# sourceMappingURL=style.css.map */
